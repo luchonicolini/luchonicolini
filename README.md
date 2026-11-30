@@ -18,7 +18,9 @@ Tengo mi propio negocio, **[Nicolini Design](https://nicolini-design.vercel.app/
 
 ## Lo que estoy construyendo
 
-**Puente** nace de una necesidad concreta: ayudar a chicos sordos o con dificultades auditivas a comunicarse con otras personas en situaciones cotidianas. Estoy trabajando en una app que combina texto, mensajes en pantalla y servicios de voz, con el objetivo de darles más autonomía. Está en desarrollo; la parte de IA sigue en modo demostración.
+**[LiberMatch](https://github.com/luchonicolini/LiberMatch)** es una aplicación móvil que busca facilitar conexiones auténticas —románticas, amistosas o sociales— entre personas con afinidades vinculadas a las ideas de la libertad y el liberalismo. El proyecto está en etapa de definición de producto, experiencia de usuario e identidad visual. La dirección elegida es una experiencia editorial propia, diseñada para iOS y Android con Flutter; Supabase es el backend candidato, todavía sujeto a validación técnica.
+
+**Gastos Compartidos** es mi forma de resolver las cuentas de un grupo: quién pagó, cuánto le corresponde a cada uno y cómo saldar las deudas. Tiene una versión nativa en SwiftUI y otra en Flutter, con persistencia local y pruebas sobre los cálculos.
 
 **Gastos Compartidos** es mi forma de resolver las cuentas de un grupo: quién pagó, cuánto le corresponde a cada uno y cómo saldar las deudas. Tiene una versión nativa en SwiftUI y otra en Flutter, con persistencia local y pruebas sobre los cálculos.
 
@@ -31,7 +33,7 @@ Tengo mi propio negocio, **[Nicolini Design](https://nicolini-design.vercel.app/
 | [Gastos Compartidos · iOS](https://github.com/luchonicolini/Gastos-Compartidos) | Grupos, gastos, balances y liquidaciones. MVVM y tests de lógica. | SwiftUI · SwiftData · XCTest | [COMPLETAR: enlace de publicación iOS si existe] |
 | [Gastos Compartidos · Flutter](https://github.com/luchonicolini/Gastos-Compartidos-Flutter) | Multimoneda, dinero en centavos y datos locales. | Flutter · Dart · Drift | [COMPLETAR: enlace de publicación Android si existe] |
 | [StitchHub](https://github.com/luchonicolini/StitchHub) | Galería de diseños, perfiles y publicación autenticada. | Next.js · TypeScript · Supabase | [Demo](https://stitch-hub-one.vercel.app) |
-| [Puente](https://github.com/luchonicolini/Puente_Flutter) | Comunicación accesible por texto y servicios de voz. | Flutter · Dart · STT/TTS | [COMPLETAR: demo instalable o publicación de Puente si existe] |
+| [Puente](https://github.com/luchonicolini/Puente_Flutter) | Aplicación de comunicación accesible por texto y servicios de voz. **Proyecto finalizado.** | Flutter · Dart · STT/TTS | [Repositorio](https://github.com/luchonicolini/Puente_Flutter) |
 | [Scriptor Digital](https://github.com/luchonicolini/scriptor-digital) | Sitio de servicios con formularios validados en cliente y servidor. | Next.js · TypeScript · Zod | [Web](https://scriptordigital.vercel.app/) |
 | [SwiftUI Sign Up](https://github.com/luchonicolini/SwiftUI_SignUp) | Ejercicio de interfaz con componentes reutilizables. | SwiftUI · UIKit | [Capturas](https://github.com/luchonicolini/SwiftUI_SignUp#capturas) |
 
