@@ -22,16 +22,14 @@ Tengo mi propio negocio, **[Nicolini Design](https://nicolini-design.vercel.app/
 
 **Gastos Compartidos** es mi forma de resolver las cuentas de un grupo: quién pagó, cuánto le corresponde a cada uno y cómo saldar las deudas. Tiene una versión nativa en SwiftUI y otra en Flutter, con persistencia local y pruebas sobre los cálculos.
 
-**Gastos Compartidos** es mi forma de resolver las cuentas de un grupo: quién pagó, cuánto le corresponde a cada uno y cómo saldar las deudas. Tiene una versión nativa en SwiftUI y otra en Flutter, con persistencia local y pruebas sobre los cálculos.
-
 **StitchHub** reúne diseños de interfaces con sus prompts y código. Es el proyecto donde trabajo el lado full stack: Next.js, Supabase, perfiles y publicación de contenido.
 
 ## Proyectos para recorrer
 
 | Proyecto | Qué vas a encontrar | Stack | Ver |
 | --- | --- | --- | --- |
-| [Gastos Compartidos · iOS](https://github.com/luchonicolini/Gastos-Compartidos) | Grupos, gastos, balances y liquidaciones. MVVM y tests de lógica. | SwiftUI · SwiftData · XCTest | [COMPLETAR: enlace de publicación iOS si existe] |
-| [Gastos Compartidos · Flutter](https://github.com/luchonicolini/Gastos-Compartidos-Flutter) | Multimoneda, dinero en centavos y datos locales. | Flutter · Dart · Drift | [COMPLETAR: enlace de publicación Android si existe] |
+| [Gastos Compartidos · iOS](https://github.com/luchonicolini/Gastos-Compartidos) | Grupos, gastos, balances y liquidaciones. MVVM y tests de lógica. | SwiftUI · SwiftData · XCTest | [Repositorio](https://github.com/luchonicolini/Gastos-Compartidos) |
+| [Gastos Compartidos · Flutter](https://github.com/luchonicolini/Gastos-Compartidos-Flutter) | Multimoneda, dinero en centavos y datos locales. | Flutter · Dart · Drift | [Repositorio](https://github.com/luchonicolini/Gastos-Compartidos-Flutter) |
 | [StitchHub](https://github.com/luchonicolini/StitchHub) | Galería de diseños, perfiles y publicación autenticada. | Next.js · TypeScript · Supabase | [Demo](https://stitch-hub-one.vercel.app) |
 | [Puente](https://github.com/luchonicolini/Puente_Flutter) | Aplicación de comunicación accesible por texto y servicios de voz. **Proyecto finalizado.** | Flutter · Dart · STT/TTS | [Repositorio](https://github.com/luchonicolini/Puente_Flutter) |
 | [Scriptor Digital](https://github.com/luchonicolini/scriptor-digital) | Sitio de servicios con formularios validados en cliente y servidor. | Next.js · TypeScript · Zod | [Web](https://scriptordigital.vercel.app/) |
@@ -58,7 +56,7 @@ Trabajo con una idea simple: dejar claro qué se va a construir antes de empezar
 
 Diseño y desarrollo de sitios web, aplicaciones y soluciones digitales a medida.
 
-[COMPLETAR: experiencia previa o trabajos con clientes]
+Actualmente desarrollo proyectos propios y trabajo en soluciones digitales desde Nicolini Design.
 
 ## A few words in English
 
